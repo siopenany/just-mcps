@@ -5,6 +5,8 @@
 [![npm version](https://img.shields.io/npm/v/@openanysi/academic-paper-research-mcp.svg)](https://www.npmjs.com/package/@openanysi/academic-paper-research-mcp)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg)](https://nodejs.org/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-siopenany-just-mcps-4dfb63b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-siopenany-just-mcps-4dfb63b2)
+
 
 English | [简体中文](docs/README.zh-CN.md)
 
